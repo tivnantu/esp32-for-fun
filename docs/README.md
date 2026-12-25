@@ -25,6 +25,21 @@ LCDWiki ES3C35P（ESP32-S3，ST77922 QSPI，320×480）的规格与实测记录�
 | [`06-troubleshooting.md`](06-troubleshooting.md) | 症状索引与处置入口 |
 | [`07-open-items.md`](07-open-items.md) | 未验证项登记、批次风险、验收判据 |
 
+## 厂商资料
+
+厂商为深圳市全动电子技术有限公司（QDtech），资料由 LCDWiki 发布：
+
+- 产品页：[中文](https://www.lcdwiki.com/zh/index.php?title=3.5inch_ESP32-S3_Display) / [English](https://www.lcdwiki.com/3.5inch_ESP32-S3_Display)
+- 在线资料目录：<https://www.lcdwiki.com/res/ES3C35P/>
+- 产品规格书：[中文 V1.0](https://www.lcdwiki.com/res/ES3C35P/3.5inch_IPS_ESP32-S3%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6_V1.0.pdf) / [English V1.0](https://www.lcdwiki.com/res/ES3C35P/3.5inch_IPS_ESP32-S3_Specification_V1.0.pdf)
+- 用户手册：[中文](https://www.lcdwiki.com/res/ES3C35P/3.5inch_IPS_ESP32-S3%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.pdf) / [English](https://www.lcdwiki.com/res/ES3C35P/3.5inch_IPS_ESP32-S3_User_Manual.pdf)
+- 快速使用说明：[中文](https://www.lcdwiki.com/res/ES3C35P/3.5inch_ESP32-S3_%e5%bf%ab%e9%80%9f%e4%bd%bf%e7%94%a8%e6%89%8b%e5%86%8c.pdf) / [English](https://www.lcdwiki.com/res/ES3C35P/3.5inch_ESP32-S3_Quick_Start_Manual.pdf) / [快速使用资料包](https://www.lcdwiki.com/res/ES3C35P/3.5inch_IPS_ESP32-S3_ES3C35P_Quick_Start.zip)
+- 原理图：[ESP32-S3原理图.pdf](https://www.lcdwiki.com/res/ES3C35P/ESP32-S3%E5%8E%9F%E7%90%86%E5%9B%BE.pdf)
+- 尺寸图：[3.5inch_ESP32-S3_touch_Size.pdf](https://www.lcdwiki.com/res/ES3C35P/3.5inch_ESP32-S3_touch_Size.pdf)
+- 3D 图：[3.5inch_ESP32-S3_board.zip](https://www.lcdwiki.com/res/ES3C35P/3.5inch_ESP32-S3_board.zip)
+- IO 资源分配表：[ESP32-S3_IO资源分配表.xlsx](https://www.lcdwiki.com/res/ES3C35P/ESP32-S3_IO%E8%B5%84%E6%BA%90%E5%88%86%E9%85%8D%E8%A1%A8.xlsx)
+- 完整资料包：从产品页「完整资料包下载」获取（百度网盘、123 云盘），含 `1-示例程序_Demo/`、`3-尺寸图/`、`4-数据手册_DataSheet/`、`5-原理图_Schematic/` 等目录
+
 文中 `1-示例程序_Demo/`、`3-尺寸图/`、`4-数据手册_DataSheet/`、`5-原理图_Schematic/` 与 `Example_*` 均指随板厂商资料包（本仓库未收录）。
 
 标记约定：`[实测+交叉]` 本模块实测且与厂商资料一致；`[实测]` 本模块实测；`[文档]` 厂商资料记载、未实测；`[勘误]` 厂商资料错误，附正确值。
