@@ -1,0 +1,8 @@
+# 打开全部可选子系统。
+# 用途：与出厂配置一同构建，保证可选子系统源码始终可编译。
+# 用法：scripts/build.sh --all
+CONFIG_BSP_ENABLE_TOUCH=y
+CONFIG_BSP_ENABLE_RGB=y
+CONFIG_BSP_ENABLE_BATTERY=y
+CONFIG_BSP_ENABLE_SDCARD=y
+CONFIG_BSP_ENABLE_AUDIO=y

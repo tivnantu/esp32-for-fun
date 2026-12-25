@@ -1,0 +1,12 @@
+# 混合配置：只开启触摸与 MicroSD，音频与电池关闭。
+#
+# 用途：出厂（全关）与全开只覆盖门控两个角；本配置让复合条件各由单侧满足：
+#   BSP_ENABLE_I2C_BUS（Kconfig）    仅由 BSP_ENABLE_TOUCH 满足
+#   DEMO_ENABLE_STATUS_SCENE（示例） 仅由 BSP_ENABLE_SDCARD 满足
+#
+# 用法：scripts/build.sh --mixed
+CONFIG_BSP_ENABLE_TOUCH=y
+CONFIG_BSP_ENABLE_RGB=n
+CONFIG_BSP_ENABLE_AUDIO=n
+CONFIG_BSP_ENABLE_BATTERY=n
+CONFIG_BSP_ENABLE_SDCARD=y

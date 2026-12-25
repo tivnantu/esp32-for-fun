@@ -1,0 +1,28 @@
+# 声明
+
+## 知识产权归属
+
+`LICENSE` 中的 MIT 条款适用于本仓库自身的代码与文档。
+
+## 第三方内容
+
+下列内容版权归各自所有者，许可条款随其分发，不受本工程 `LICENSE` 覆盖。
+组件版本以 `examples/demo/dependencies.lock` 为准。
+
+| 内容 | 许可 |
+| --- | --- |
+| espressif/esp_lcd_st77922 | Apache-2.0 |
+| espressif/esp_codec_dev | Apache-2.0 |
+| espressif/led_strip | Apache-2.0 |
+| espressif/cmake_utilities | Apache-2.0 |
+| ESP-IDF | Apache-2.0（随附第三方组件各自适用其自带许可） |
+| 8×8 位图字体（`font8x8_basic.h`） | Public Domain |
+
+再分发前须逐项核对许可证条款。厂商资料包内示例代码的许可条款以其文件内声明为准。
+
+## 厂商资料
+
+初始化序列、引脚映射与器件型号取自模组厂商随板提供的资料包，
+这些事实性信息的著作权归属见厂商资料包自身的声明。功放型号冲突见
+[`docs/01-hardware.md`](docs/01-hardware.md) 第 2.4 节；本工程按 FM8002E 记述，
+驱动不依赖具体功放型号。

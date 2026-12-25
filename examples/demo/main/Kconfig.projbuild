@@ -1,0 +1,6 @@
+config DEMO_ENABLE_STATUS_SCENE
+    bool
+    default y
+    depends on BSP_ENABLE_BATTERY || BSP_ENABLE_SDCARD
+    help
+        status 场景在电池检测或 MicroSD 任一启用时编译。
